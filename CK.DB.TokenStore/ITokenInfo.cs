@@ -6,7 +6,7 @@ namespace CK.DB.TokenStore;
 /// <summary>
 /// Simple poco which represents token information.
 /// </summary>
-public interface ITokenInfo : IPoco
+public partial interface ITokenInfo : IPoco
 {
     /// <summary>
     /// Gets the token identifier.
